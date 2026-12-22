@@ -1,84 +1,107 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=210&section=header&text=Eng%20Shekeye&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Eng Shekeye banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:17365d,100:2563eb&height=220&section=header&text=AHMED%20SULEYMAN%20ABDI&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Eng%20Shekeye&descAlignY=58" alt="Ahmed Suleyman Abdi"/>
 
-# 👋 Hi, I'm Eng Shekeye
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Engineer;Python+%26+Full-Stack+Developer;Cybersecurity+%26+AI+Enthusiast;Build.+Secure.+Share+Knowledge.)](https://github.com/eng-Shekeye450)
 
-**Software Engineer · Full-Stack Developer · Cybersecurity Practitioner**
-
-I build secure web applications, explore cybersecurity, and share technical knowledge.
-
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:engahmedsuleimancabdi@gmail.com)
-![Open to collaboration](https://img.shields.io/badge/Open%20to-Collaboration-0F766E?style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=eng-Shekeye450&style=flat-square&color=2563eb)
+![Open to work](https://img.shields.io/badge/Open_to-Remote_Opportunities-238636?style=flat-square)
 
 </div>
 
----
+## 🎯 About Me
 
-## 🚀 About Me
+```python
+class EngShekeye:
+    name = "Ahmed Suleyman Abdi"
+    role = "Software Engineer"
+    education = "MSc Software Engineering — in progress"
+    university = "Nankai University"
 
-- 💻 I develop web applications and REST APIs with Python and JavaScript.
-- 🔐 I’m interested in secure software, networking, and defensive cybersecurity.
-- 🌱 I’m expanding my skills in React and application security.
-- 🎨 I create learning content through **Saylac Creative** and **CyberBaro**.
+    building = [
+        "Secure web applications",
+        "REST APIs and AI-powered tools",
+        "Semantic segmentation research"
+    ]
 
-## 🛠️ Tech Stack
+    interests = [
+        "Backend Engineering",
+        "Cybersecurity",
+        "Machine Learning",
+        "Open Source"
+    ]
 
-### Languages
+    motto = "Build. Secure. Share Knowledge."
+```
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
+> I enjoy solving practical problems through secure software, research and technology education.
 
-### Frameworks & Databases
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-### Tools & Security
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-**Security foundations** · Networking · Linux security · Penetration testing fundamentals
-
-## 🌐 Featured Projects
-
-### StudyOverlap
-
-Find a study time across time zones, compare local schedules and export a calendar invite.
-
-[Try StudyOverlap](https://studyoverlap.elvenbatch10.chatgpt.site) · [View source and tests](https://github.com/eng-Shekeye450/eng-Shekeye450/tree/main/StudyOverlap)
-
-### Saylac Creative
-
-An online learning platform for design and technology, built with HTML, CSS, JavaScript, and a backend API.
-
-**Status** · Backend and API in development
-
-## 📫 Get in Touch
-
-- **Email** · [engahmedsuleimancabdi@gmail.com](mailto:engahmedsuleimancabdi@gmail.com)
-- **GitHub** · [@eng-Shekeye450](https://github.com/eng-Shekeye450)
-- **CyberBaro** · Technical tutorials and cybersecurity awareness
-
-I'm open to collaborations, freelance projects, teaching, and security-focused opportunities.
-
----
+## 🌐 Connect With Me
 
 <div align="center">
 
-**Build · Secure · Share Knowledge**
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eng-Shekeye450)
+[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:engahmedsuleimancabdi@gmail.com)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=100&section=footer" alt="" />
+</div>
+
+## 🛠️ Tech Stack
+
+**Languages & web development**
+
+[![Skills](https://skillicons.dev/icons?i=python,js,cpp,html,css,php,react,flask,nodejs,tailwind&perline=10)](https://skillicons.dev)
+
+**Databases, AI & developer tools**
+
+[![Skills](https://skillicons.dev/icons?i=mysql,postgres,sqlite,pytorch,sklearn,git,github,linux,bash,vscode&perline=10)](https://skillicons.dev)
+
+![REST API](https://img.shields.io/badge/REST_API-2563EB?style=flat-square)
+![Networking](https://img.shields.io/badge/Networking-0F766E?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-334155?style=flat-square)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | Description | Technology |
+| --- | --- | --- |
+| [StudyOverlap](https://github.com/eng-Shekeye450/eng-Shekeye450/tree/main/StudyOverlap) | Find overlapping study times across time zones. [Live demo](https://studyoverlap.elvenbatch10.chatgpt.site) | Web development |
+| PhishGuard AI | Machine-learning phishing URL detection application | Python, Flask, React |
+| MM-OR Research | Semantic segmentation research for operating-room scenes | PyTorch, SegFormer |
+| Saylac Creative | Technology and design learning platform; backend in development | HTML, CSS, JavaScript |
+| CyberBaro | Cybersecurity awareness and technical education | Security education |
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=eng-Shekeye450&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng-Shekeye450&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=eng-Shekeye450&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=eng-Shekeye450&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph"/>
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=eng-Shekeye450&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" alt="GitHub trophies"/>
+
+</div>
+
+## 🎓 Education & Focus
+
+- MSc Software Engineering — Nankai University (in progress)
+- BSc Computer Science — University of Somalia
+- Cybersecurity, secure software engineering and applied AI
+
+<div align="center">
+
+**Available for remote opportunities and technical collaboration.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:17365d,100:2563eb&height=100&section=footer" alt=""/>
 
 </div>
