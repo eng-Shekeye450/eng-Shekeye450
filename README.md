@@ -51,7 +51,13 @@ I build secure web applications, explore cybersecurity, and share technical know
 
 **Security foundations** · Networking · Linux security · Penetration testing fundamentals
 
-## 🌐 Featured Project
+## 🌐 Featured Projects
+
+### StudyOverlap
+
+Find a study time across time zones, compare local schedules and export a calendar invite.
+
+[Try StudyOverlap](https://studyoverlap.elvenbatch10.chatgpt.site) · [View source and tests](https://github.com/eng-Shekeye450/eng-Shekeye450/tree/main/StudyOverlap)
 
 ### Saylac Creative
 

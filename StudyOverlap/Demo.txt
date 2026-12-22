@@ -1,0 +1,59 @@
+0 seconds | College / University division
+StudyOverlap
+Ahmed Suleyman Abdi  •  Solo entry  •  Cosmo Hacks 2026
+Three students need an hour together. Their clocks disagree.
+
+11 seconds | 01   /   The problem
+One call, three cities
+Ahmed studies in Tianjin. Asha lives in Mogadishu. Sam is in New York.
+A convenient evening in China can land before breakfast in New York.
+
+22 seconds | 02   /   Local hours
+Enter hours on your own clock
+Ahmed is free 18:00–23:00, Asha 13:00–18:00 and Sam 08:00–12:00.
+The chart uses Ahmed’s clock. Each column is a possible start.
+
+33 seconds | 03   /   Reading the chart
+Look for dark green
+Mint marks individual availability. Dark green means everyone can attend.
+Orange marks the chosen start. Each block is a 15-minute step.
+
+44 seconds | 04   /   A fairer choice
+Give everyone some room
+Several times work. At 21:00, Sam would have to start the moment he is free.
+The planner prefers a time that leaves a break on both sides for everyone.
+
+55 seconds | 05   /   Change one constraint
+Sam has a morning class
+Move Sam’s start to 09:30. Only 30 minutes remain before Ahmed signs off.
+A one-hour meeting no longer fits. The app disables calendar export.
+
+66 seconds | 06   /   Resolve the conflict
+Try a 30-minute session
+Keep the same availability and shorten the session. One start now fits.
+The meeting ends at 23:00 in Tianjin. No student has to stay late.
+
+77 seconds | 07   /   Share the plan
+One invitation, local dates
+Copy the group message to share a local date and time for each student.
+Download a calendar event in UTC to keep every invitation synchronized.
+
+88 seconds | 08   /   Different dates
+Crossing midnight
+Ahmed now studies from 22:00 to 02:00. Asha can stay until 22:00.
+The app shows the next date when a meeting ends after midnight.
+
+99 seconds | 09   /   Implementation
+Search real instants
+JavaScript checks each quarter hour using Intl.DateTimeFormat and IANA zones.
+The first student sets the day. Availability repeats on each local day.
+
+110 seconds | 10   /   Checks and limits
+What happens when clocks change?
+Nine tests cover short and long days, overnight hours and calendar export.
+The planner uses one daily window per person. It does not read private calendars.
+
+121 seconds | 11   /   AI disclosure
+StudyOverlap
+ChatGPT helped design the interface, write the code, create tests and build this demo.
+Try changing the session length. See who can attend before sending the invite.
