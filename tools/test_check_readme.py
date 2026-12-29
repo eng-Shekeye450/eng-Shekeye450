@@ -42,5 +42,19 @@ class MainTests(unittest.TestCase):
         self.assertEqual(main(), 1)
 
 
+    def test_no_images_skips_network(self):
+        path = self.readme.return_value.resolve.return_value.parents.__getitem__.return_value.__truediv__.return_value
+        path.read_text.return_value = "No images here"
+        self.assertEqual(main(), 0)
+        self.urlopen.assert_not_called()
+
+    def test_failure_does_not_skip_remaining_images(self):
+        path = self.readme.return_value.resolve.return_value.parents.__getitem__.return_value.__truediv__.return_value
+        path.read_text.return_value = "![a](https://example.com/a) ![b](https://example.com/b)"
+        response = self.urlopen.return_value.__enter__.return_value
+        response.headers.get_content_type.side_effect = ["text/html", "image/png"]
+        self.assertEqual(main(), 1)
+        self.assertEqual(self.urlopen.call_count, 2)
+
 if __name__ == '__main__':
     unittest.main()
