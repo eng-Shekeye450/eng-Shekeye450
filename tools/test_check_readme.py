@@ -11,6 +11,26 @@ class ImageURLTests(unittest.TestCase):
     def test_html_image(self):
         self.assertEqual(image_urls('<img width="50%" src="https://example.com/a.png"/>'), ['https://example.com/a.png'])
 
+    def test_html_attribute_variants(self):
+        self.assertEqual(
+            image_urls("<IMG SRC='https://example.com/a.png'> "
+                       "<img src=https://example.com/b.png>"),
+            ["https://example.com/a.png", "https://example.com/b.png"],
+        )
+
+    def test_ignores_data_src_and_html_comments(self):
+        self.assertEqual(
+            image_urls('<img data-src="https://example.com/a.png"> '
+                       '<!-- <img src="https://example.com/b.png"> -->'),
+            [],
+        )
+
+    def test_html_decodes_entities(self):
+        self.assertEqual(
+            image_urls('<img src="https://example.com/a?x=1&amp;y=2">'),
+            ["https://example.com/a?x=1&y=2"],
+        )
+
     def test_deduplicates_and_sorts(self):
         self.assertEqual(image_urls('![b](https://example.com/b) ![a](https://example.com/a) <img src="https://example.com/b">'), ['https://example.com/a', 'https://example.com/b'])
 
