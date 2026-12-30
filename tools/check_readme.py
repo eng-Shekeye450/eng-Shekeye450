@@ -1,12 +1,31 @@
 """Check HTTPS image URLs in the profile README using the standard library."""
 import re
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import URLError
 
+class ImageSourceParser(HTMLParser):
+    """Collect actual src attributes from HTML image elements."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.urls = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "img":
+            for name, value in attrs:
+                if name == "src" and value:
+                    self.urls.append(value)
+                    break
+
+
 def image_urls(markdown):
-    html = re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', markdown)
+    parser = ImageSourceParser()
+    parser.feed(markdown)
+    parser.close()
+    html = parser.urls
     md = re.findall(r'!\[[^\]]*\]\((https://[^\s)]+)\)', markdown)
     return sorted(set(url for url in html + md if url.startswith("https://")))
 
