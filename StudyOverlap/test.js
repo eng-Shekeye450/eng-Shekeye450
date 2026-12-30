@@ -11,4 +11,18 @@ assert.equal(local(Date.UTC(2027,1,1),'Asia/Kathmandu').min,345)
 assert.equal(run([p('UTC',8,9)]).ranked[0].buffer,0)
 assert.equal(run([p('UTC',8,9),p('UTC',9,10)]).ranked[0].count,1)
 assert.match(ics(Date.UTC(2027,0,1,23,30),60),/DTEND:20270102T003000Z/)
-console.log('9 checks passed')
+// Verify the calendar day is anchored to the first participant, not UTC.
+const au=run([p('Australia/Sydney',8,9)],60,'2027-01-12')
+assert.equal(local(au.slots[0].t,'Australia/Sydney').date,'2027-01-12')
+assert.equal(au.slots[0].t,Date.UTC(2027,0,11,13,0))
+// Equal scores must favor the earlier instant.
+const tied=run([p('UTC',8,9.25)])
+assert.equal(tied.ranked[0].t,Date.UTC(2027,0,12,8,0))
+// A 45-minute offset must still produce an exact local meeting start.
+const kt=run([p('Asia/Kathmandu',8,9)])
+assert.equal(kt.ranked[0].t,Date.UTC(2027,0,12,2,15))
+// Calendar export uses UTC and CRLF, including the final line break.
+const event=ics(Date.UTC(2027,0,1,23,30),60)
+assert.match(event,/DTSTART:20270101T233000Z\r\nDTEND:20270102T003000Z/)
+assert.ok(event.endsWith('END:VCALENDAR\r\n'))
+console.log('15 checks passed')
